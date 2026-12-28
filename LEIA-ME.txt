@@ -1,14 +1,18 @@
-INDUSTRIA ADESIVOS — V5 · IDENTIDADE E ESTÚDIO FOTOGRÁFICO
+INDUSTRIA ADESIVOS — V5.1 · IMAGEM HD, IDENTIDADE E ESTÚDIO FOTOGRÁFICO
 
 PUBLICAÇÃO
 1. Faça backup dos arquivos atuais da hospedagem.
 2. Extraia o ZIP para a raiz pública do site (normalmente public_html).
-3. Preserve index.html, industria-v5.css, industria-v5.js, photo-data.js,
-   photo-renderer.js, configurator.js e as pastas img e fonts.
+3. Preserve index.html, industria-v51.css, industria-v5.js, photo-data-hd.js,
+   photo-renderer-hd.js, configurator-hd.js e as pastas img e fonts.
 4. Teste o site HTTPS e os botões de orçamento antes de substituir a produção.
    Nada foi publicado automaticamente em industriaadesivos.com.
 
 ESTÚDIO
+- Correção de nitidez: miniaturas independentes das fotos HD (1672 x 941).
+  A prévia é exibida em PNG sem perdas, com canvas separado apenas para cálculo.
+  Cinco fontes foram reexportadas diretamente das imagens originais em alta qualidade;
+  a fotografia da BMW foi preservada.
 - BMW Série 3 original restaurada; novas imagens conceituais de referência
   Volkswagen Jetta GLI, Porsche 911, Toyota Hilux, BYD Seal e BYD Song Plus com visual fotográfico.
 - Canvas 2D e máscaras individuais de cada imagem. Cor e reflexos modificados

@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#101112"><meta property="og:title" content="Industria Adesivos • PPF & Envelopamento"><meta property="og:type" content="website"><meta property="og:description" content="PPF, envelopamento e projetos automotivos em Betim."><meta property="og:image" content="https://industriaadesivos.com/img/portfolio-1.webp">
 <link rel="canonical" href="https://industriaadesivos.com/"><link rel="icon" href="img/logo.png">
 <link rel="preload" href="img/campanha-porsche.webp" as="image"><link rel="preload" href="fonts/barlow-bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="industria-v5.css">
-<script defer src="photo-data.js"></script><script defer src="photo-renderer.js"></script><script defer src="configurator.js"></script><script defer src="industria-v5.js"></script>
+<link rel="stylesheet" href="industria-v51.css">
+<script defer src="photo-data-hd.js"></script><script defer src="photo-renderer-hd.js"></script><script defer src="configurator-hd.js"></script><script defer src="industria-v5.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"Industria Adesivos","url":"https://industriaadesivos.com/","telephone":"+55 31 99368-9193","address":{"@type":"PostalAddress","streetAddress":"Rua Espírito Santo, 205 - Decamão","addressLocality":"Betim","addressRegion":"MG","postalCode":"32603-022","addressCountry":"BR"},"openingHours":"Mo-Fr 07:30-17:30","sameAs":["https://www.instagram.com/industria.adesivos/"]}</script>
 </head>
 <body>
@@ -66,7 +66,7 @@
     <div class="config-view">
      <div class="view-header"><div><span class="config-kicker">Estúdio de cores</span><h3 id="model-title">BMW Série 3</h3></div><button type="button" class="cfg-icon" id="reset-project" title="Restaurar configuração" aria-label="Restaurar configuração">↺</button></div>
      <div class="vehicle-stage" id="vehicle-stage">
-      <img id="vehicle-original" src="img/estudio-bmw.webp" alt="BMW Série 3 em estúdio" width="1672" height="941"><canvas id="vehicle-photo" aria-label="Prévia fotográfica do veículo personalizado" hidden></canvas>
+      <img id="vehicle-original" src="img/estudio-bmw-hd.webp" alt="BMW Série 3 em estúdio" decoding="async" width="1672" height="941"><img id="vehicle-photo" alt="Prévia fotográfica do veículo personalizado" width="1672" height="941" decoding="async" hidden>
       <div class="loading-car" id="car-loading">Carregando estúdio...</div>
       <div class="stage-caption"><strong id="stage-model-label">BMW Série 3</strong><span id="stage-color-label">Azul elétrico · Brilhante</span></div><div class="view-hint" id="view-hint">Simulação ilustrativa</div>
       <div class="ppf-badge" id="ppf-badge" hidden>ÁREAS DE PPF EM VERDE</div>
@@ -78,12 +78,12 @@
     <div class="studio-config config-panel">
       <div class="config-panel-head"><span>Configuração</span><span class="config-kicker">6 veículos</span></div>
       <div class="model-select" role="group" aria-label="Modelo de veículo">
-       <button type="button" data-model="bmw" aria-pressed="true"><img src="img/estudio-bmw.webp" alt="" loading="eager"><strong>BMW</strong><small>Série 3</small></button>
-       <button type="button" data-model="jetta" aria-pressed="false"><img src="img/estudio-jetta.webp" alt="" loading="lazy"><strong>Volkswagen</strong><small>Jetta GLI</small></button>
-       <button type="button" data-model="porsche" aria-pressed="false"><img src="img/estudio-porsche.webp" alt="" loading="lazy"><strong>Porsche</strong><small>911</small></button>
-       <button type="button" data-model="hilux" aria-pressed="false"><img src="img/estudio-hilux.webp" alt="" loading="lazy"><strong>Toyota</strong><small>Hilux</small></button>
-       <button type="button" data-model="seal" aria-pressed="false"><img src="img/estudio-seal.webp" alt="" loading="lazy"><strong>BYD</strong><small>Seal</small></button>
-       <button type="button" data-model="song" aria-pressed="false"><img src="img/estudio-song.webp" alt="" loading="lazy"><strong>BYD</strong><small>Song Plus</small></button>
+       <button type="button" data-model="bmw" data-photo="img/estudio-bmw-hd.webp" aria-pressed="true"><img src="img/estudio-bmw-thumb.webp" alt="" loading="eager"><strong>BMW</strong><small>Série 3</small></button>
+       <button type="button" data-model="jetta" data-photo="img/estudio-jetta-hd.webp" aria-pressed="false"><img src="img/estudio-jetta-thumb.webp" alt="" loading="lazy"><strong>Volkswagen</strong><small>Jetta GLI</small></button>
+       <button type="button" data-model="porsche" data-photo="img/estudio-porsche-hd.webp" aria-pressed="false"><img src="img/estudio-porsche-thumb.webp" alt="" loading="lazy"><strong>Porsche</strong><small>911</small></button>
+       <button type="button" data-model="hilux" data-photo="img/estudio-hilux-hd.webp" aria-pressed="false"><img src="img/estudio-hilux-thumb.webp" alt="" loading="lazy"><strong>Toyota</strong><small>Hilux</small></button>
+       <button type="button" data-model="seal" data-photo="img/estudio-seal-hd.webp" aria-pressed="false"><img src="img/estudio-seal-thumb.webp" alt="" loading="lazy"><strong>BYD</strong><small>Seal</small></button>
+       <button type="button" data-model="song" data-photo="img/estudio-song-hd.webp" aria-pressed="false"><img src="img/estudio-song-thumb.webp" alt="" loading="lazy"><strong>BYD</strong><small>Song Plus</small></button>
       </div>
       <div class="cfg-tabs" role="tablist" aria-label="Personalização"><button id="cfg-tab-film" role="tab" aria-selected="true" aria-controls="film-panel" type="button">Envelopamento</button><button id="cfg-tab-ppf" role="tab" aria-selected="false" aria-controls="ppf-panel" type="button">Proteção PPF</button></div>
       <div role="tabpanel" id="film-panel" aria-labelledby="cfg-tab-film">
