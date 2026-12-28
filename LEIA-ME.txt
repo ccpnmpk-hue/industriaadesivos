@@ -1,0 +1,39 @@
+INDUSTRIA ADESIVOS — V5 · IDENTIDADE E ESTÚDIO FOTOGRÁFICO
+
+PUBLICAÇÃO
+1. Faça backup dos arquivos atuais da hospedagem.
+2. Extraia o ZIP para a raiz pública do site (normalmente public_html).
+3. Preserve index.html, industria-v5.css, industria-v5.js, photo-data.js,
+   photo-renderer.js, configurator.js e as pastas img e fonts.
+4. Teste o site HTTPS e os botões de orçamento antes de substituir a produção.
+   Nada foi publicado automaticamente em industriaadesivos.com.
+
+ESTÚDIO
+- BMW Série 3 original restaurada; novas imagens conceituais de referência
+  Volkswagen Jetta GLI, Porsche 911, Toyota Hilux, BYD Seal e BYD Song Plus com visual fotográfico.
+- Canvas 2D e máscaras individuais de cada imagem. Cor e reflexos modificados
+  na pintura, preservando vidros, rodas e detalhes. As máscaras e a correspondência
+  dos filmes são aproximações ilustrativas (não fotos de trabalhos realizados).
+- Uma vista fotográfica por veículo. Não há renderização 3D nem giro 360°.
+- Carroceria, capô, teto e retrovisores configuráveis; no BMW as capas originais
+  são mantidas até personalização. Acabamentos brilhante, acetinado e fosco.
+- Alternância para a imagem original no simulador, exportação PNG e compartilhamento do projeto.
+- Paleta de inspiração inclui textura aproximada de carbono grafite.
+- Layout responsivo revisado, com a imagem do veículo fixada durante a seleção no celular.
+- Não inclui seção de antes e depois.
+- Referências 3M 2080 e Avery Dennison SW900, além de paleta livre. A seleção não
+  é catálogo completo nem garantia de disponibilidade. Confirme amostras físicas.
+  Fontes:
+  https://multimedia.3m.com/mws/media/1724496O/3m-wrap-film-series-2080-brochure.pdf
+  https://graphics.averydennison.com/content/dam/averydennison/graphics/na/en/documents/promo/supreme-wrapping-film-color-swatch-poster.pdf
+- PPF: seleção de áreas e destaque verde das regiões visíveis na foto. O PPF
+  transparente não tem essa cor. A cobertura real deverá ser confirmada.
+- Compartilhar via sistema, quando a Web Share API permite, ou texto/WhatsApp.
+  Em hospedagem HTTP/HTTPS o link restaura a seleção quando aberto nesta versão.
+  Em arquivo local não há link público: compartilhe a imagem ou o resumo.
+- Orçamento recebe a configuração escolhida e pede os dados reais do veículo.
+  WhatsApp abre mensagem preenchida, sem enviar automaticamente; anexe a
+  imagem baixada se desejar.
+- Preferências ficam no navegador quando armazenamento local está disponível.
+- O simulador usa Canvas 2D, sem WebGL, API paga, back-end ou dependência externa.
+- As fotos de portfólio reais e a campanha conceitual anterior foram preservadas.
