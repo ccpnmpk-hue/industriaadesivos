@@ -1,12 +1,18 @@
-INDUSTRIA ADESIVOS — V5.1 · IMAGEM HD, IDENTIDADE E ESTÚDIO FOTOGRÁFICO
+INDUSTRIA ADESIVOS — V7.3 · PERFORMANCE LUXURY, IMAGEM HD, IDENTIDADE E ESTÚDIO FOTOGRÁFICO
 
 PUBLICAÇÃO
 1. Faça backup dos arquivos atuais da hospedagem.
 2. Extraia o ZIP para a raiz pública do site (normalmente public_html).
-3. Preserve index.html, industria-v51.css, industria-v5.js, photo-data-hd.js,
+3. Preserve index.html, industria-v73.css, industria-v73.js, photo-data-hd.js,
    photo-renderer-hd.js, configurator-hd.js e as pastas img e fonts.
 4. Teste o site HTTPS e os botões de orçamento antes de substituir a produção.
    Nada foi publicado automaticamente em industriaadesivos.com.
+
+V7.3
+- Nome completo Industria Adesivos, assinatura WRAP CUSTOM PPF e faixa de credenciais e marcas fornecidas pelo cliente.
+- Interface institucional de luxo esportivo em preto, grafite, aço e cobre; serviços, portfólio, processo, depoimentos, formulário e rodapé em tema escuro.
+- Nova campanha visual conceitual de automóvel esportivo em estúdio. As fotografias reais do portfólio foram preservadas.
+- Configurador V5.1 preservado, inclusive o sistema HD e os seis veículos.
 
 ESTÚDIO
 - Correção de nitidez: miniaturas independentes das fotos HD (1672 x 941).
@@ -41,3 +47,7 @@ ESTÚDIO
 - Preferências ficam no navegador quando armazenamento local está disponível.
 - O simulador usa Canvas 2D, sem WebGL, API paga, back-end ou dependência externa.
 - As fotos de portfólio reais e a campanha conceitual anterior foram preservadas.
+
+V7.3: países apresentados por extenso com bandeiras em PNG, sem associação individual a fabricantes e sem título adicional.
+
+V7.3: refinamento editorial, textos diretos, apresentação de marcas e credenciais sem selos genéricos, bandeiras e nomes de países. Simulador HD preservado.
